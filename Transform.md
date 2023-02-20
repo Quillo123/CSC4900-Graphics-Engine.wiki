@@ -1,7 +1,7 @@
 Every SceneObject has a transform which stores the object position, rotation, and scale in the scene. These items are then put together to create a model matrix which represents the object. 
 
-#Class Transform
-Fields
+# Class Transform
+## Fields
 - vec3 position
     - Use Accessors GetPosition() and SetPosition()
 - vec3 rotation 
@@ -13,6 +13,7 @@ Fields
 - mat4 model
     - Use Accessor GetModel(); model matrix cannot be edited directly;
     - This is the objects model matrix used for rendering
-Methods
+
+## Methods
 - Accessor Methods...
 - ToString() - Returns a string representation of the transform for printing to the console
