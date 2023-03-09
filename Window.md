@@ -7,8 +7,26 @@ Once you've set up your window and scene, you can call Window.StartApplication()
 
 While the application is running, you can call Window::main to grab the current running window. 
 
-Public Fields
-Name| Column | Column
-:----- | :----: | -----:
-Left   | Center | Right
-align  | align  | align
+### Public Static Fields
+Name        | Type          | Description
+:-----      | :----         | :-----
+main        | Window*       | A pointer to the current running window 
+
+### Public Static Methods
+Name            | Return Type   | Description
+:-----          | :----         | :-----
+CreateWindow    | Window*       | Creates a new Window and returns it to the user. Returns null if it fails to initialize the window.
+
+### Public Fields/Properties
+Name        | Property?     | Type          | Description
+:-----      | :----         | :----         | :-----
+window      | No            | GLFWwindow*   | A pointer to the GLFW window assciated with this window
+scene       | No            | Scene         | The scene this window is set to run
+Resolution  | YES           | ivec2         | The Resolution of the current window
+
+### Public Methods
+Name                | Return Type   | Description
+:-----              | :----         | :-----
+StartApplication    | void          | Begins the main application loop
+GetTime             | float         | Returns the time since the window was created
+DeltaTime           | float         | Returns the amount of time between the current frame and the last frame
