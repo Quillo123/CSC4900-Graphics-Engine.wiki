@@ -1,19 +1,17 @@
+# Transform
 Every SceneObject has a transform which stores the object position, rotation, and scale in the scene. These items are then put together to create a model matrix which represents the object. 
 
-# Class Transform
-## Fields
-- vec3 position
-    - Use Accessors GetPosition() and SetPosition()
-- vec3 rotation 
-    - Use Accessors GetRotation() and SetRotation()
-    - note: Rotation is currently stored as a 3D vector, however, for full rotational functionality, using a Quaternion based system should be considered
-- vec3 scale
-    - Use Accessors GetScale() and SetScale()
-    - scale affects the size of the object when rendered
-- mat4 model
-    - Use Accessor GetModel(); model matrix cannot be edited directly;
-    - This is the objects model matrix used for rendering
+Upon creation, a transforms position and rotation are set to the zero vector, and scale is set to the one vector
 
-## Methods
-- Accessor Methods...
-- ToString() - Returns a string representation of the transform for printing to the console
+### Public Fields/Properties
+Name        | Property?     | Type          | Description
+:-----      | :----         | :----         | :-----
+Position    | YES           | vec3          | The position of the transform in world space
+Rotation    | YES           | vec3          | The Euler rotation of the transform 
+Scale       | YES           | vec3          | The Scale of the transform
+
+### Public Methods
+Signature       | Return Type   | Description
+:-----          | :----         | :-----
+Forward()       | vec3          | Returns the transforms normalized forward vector
+Model()         | mat4          | Returns the transforms model matrix

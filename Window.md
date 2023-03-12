@@ -13,9 +13,9 @@ Name        | Type          | Description
 main        | Window*       | A pointer to the current running window 
 
 ### Public Static Methods
-Name            | Return Type   | Description
+Signature       | Return Type   | Description
 :-----          | :----         | :-----
-CreateWindow    | Window*       | Creates a new Window and returns it to the user. Returns null if it fails to initialize the window.
+CreateWindow()  | Window*       | Creates a new Window and returns it to the user. Returns null if it fails to initialize the window.
 
 ### Public Fields/Properties
 Name        | Property?     | Type          | Description
@@ -25,8 +25,8 @@ scene       | No            | Scene         | The scene this window is set to ru
 Resolution  | YES           | ivec2         | The Resolution of the current window
 
 ### Public Methods
-Name                | Return Type   | Description
+Signature           | Return Type   | Description
 :-----              | :----         | :-----
-StartApplication    | void          | Begins the main application loop
-GetTime             | float         | Returns the time since the window was created
-DeltaTime           | float         | Returns the amount of time between the current frame and the last frame
+StartApplication()  | void          | Begins the main application loop
+GetTime()           | float         | Returns the time since the window was created
+DeltaTime()         | float         | Returns the amount of time between the current frame and the last frame
